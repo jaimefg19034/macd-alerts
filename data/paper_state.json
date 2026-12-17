@@ -1,41 +1,41 @@
 {
   "last_bar_processed": {
-    "AAPL": 1797454800,
-    "AMD": 1797454800,
-    "AMZN": 1797454800,
-    "AVGO": 1797454800,
-    "EURGBP=X": 1797512400,
-    "EURUSD=X": 1797512400,
-    "GOOGL": 1797454800,
-    "JPM": 1797454800,
-    "META": 1797454800,
-    "MRNA": 1797454800,
-    "MSFT": 1797454800,
-    "MU": 1797454800,
-    "NVDA": 1797454800,
-    "OCGN": 1797454800,
-    "SAN.MC": 1797512400,
-    "TSLA": 1797454800,
-    "XOM": 1797454800
+    "AAPL": 1797532200,
+    "AMD": 1797532200,
+    "AMZN": 1797532200,
+    "AVGO": 1797532200,
+    "EURGBP=X": 1797530400,
+    "EURUSD=X": 1797530400,
+    "GOOGL": 1797532200,
+    "JPM": 1797532200,
+    "META": 1797532200,
+    "MRNA": 1797532200,
+    "MSFT": 1797532200,
+    "MU": 1797532200,
+    "NVDA": 1797532200,
+    "OCGN": 1797532200,
+    "SAN.MC": 1797525000,
+    "TSLA": 1797532200,
+    "XOM": 1797532200
   },
   "last_processed": {
-    "AAPL": 1797453000,
-    "AMD": 1797453000,
-    "AMZN": 1797453000,
-    "AVGO": 1797453000,
-    "EURGBP=X": 1797508800,
-    "EURUSD=X": 1797508800,
-    "GOOGL": 1797453000,
-    "JPM": 1797453000,
-    "META": 1797453000,
-    "MRNA": 1797453000,
-    "MSFT": 1797453000,
-    "MU": 1797453000,
-    "NVDA": 1797453000,
-    "OCGN": 1797453000,
-    "SAN.MC": 1797508800,
-    "TSLA": 1797453000,
-    "XOM": 1797453000
+    "AAPL": 1797528600,
+    "AMD": 1797528600,
+    "AMZN": 1797528600,
+    "AVGO": 1797528600,
+    "EURGBP=X": 1797526800,
+    "EURUSD=X": 1797526800,
+    "GOOGL": 1797528600,
+    "JPM": 1797528600,
+    "META": 1797528600,
+    "MRNA": 1797528600,
+    "MSFT": 1797528600,
+    "MU": 1797528600,
+    "NVDA": 1797528600,
+    "OCGN": 1797528600,
+    "SAN.MC": 1797523200,
+    "TSLA": 1797528600,
+    "XOM": 1797528600
   },
   "positions": {
     "AAPL": {
@@ -49,14 +49,24 @@
       "target_price": 336.7482025146484
     },
     "AMZN": {
-      "direction": "SELL",
-      "entry_index": 284,
-      "entry_price": 250.8699951171875,
-      "entry_timestamp": 1797368400,
+      "direction": "BUY",
+      "entry_index": 292,
+      "entry_price": 258.05499267578125,
+      "entry_timestamp": 1797521400,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797370200,
-      "stop_price": 254.6330450439453,
-      "target_price": 243.34389526367187
+      "signal_timestamp": 1797521400,
+      "stop_price": 254.18416778564452,
+      "target_price": 265.7966424560547
+    },
+    "AVGO": {
+      "direction": "BUY",
+      "entry_index": 292,
+      "entry_price": 381.6000061035156,
+      "entry_timestamp": 1797521400,
+      "risk_mode": "fixed_sl_tp_v1",
+      "signal_timestamp": 1797521400,
+      "stop_price": 375.8760060119629,
+      "target_price": 393.0480062866211
     },
     "EURUSD=X": {
       "direction": "BUY",
@@ -67,56 +77,6 @@
       "signal_timestamp": 1797472800,
       "stop_price": 1.0652499318122863,
       "target_price": 1.0732593297958373
-    },
-    "GOOGL": {
-      "direction": "BUY",
-      "entry_index": 287,
-      "entry_price": 262.510009765625,
-      "entry_timestamp": 1797442200,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797442200,
-      "stop_price": 258.5723596191406,
-      "target_price": 270.38531005859375
-    },
-    "META": {
-      "direction": "BUY",
-      "entry_index": 290,
-      "entry_price": 678.89501953125,
-      "entry_timestamp": 1797453000,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797453000,
-      "stop_price": 668.7115942382812,
-      "target_price": 699.2618701171875
-    },
-    "MRNA": {
-      "direction": "BUY",
-      "entry_index": 290,
-      "entry_price": 221.2100067138672,
-      "entry_timestamp": 1797453000,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797453000,
-      "stop_price": 217.89185661315918,
-      "target_price": 227.8463069152832
-    },
-    "MSFT": {
-      "direction": "BUY",
-      "entry_index": 287,
-      "entry_price": 422.9200134277344,
-      "entry_timestamp": 1797442200,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797442200,
-      "stop_price": 416.5762132263184,
-      "target_price": 435.60761383056644
-    },
-    "NVDA": {
-      "direction": "BUY",
-      "entry_index": 289,
-      "entry_price": 122.41500091552734,
-      "entry_timestamp": 1797449400,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797449400,
-      "stop_price": 120.57877590179443,
-      "target_price": 126.08745094299317
     },
     "SAN.MC": {
       "direction": "BUY",
@@ -129,14 +89,14 @@
       "target_price": 10.417420330047607
     },
     "TSLA": {
-      "direction": "SELL",
-      "entry_index": 291,
-      "entry_price": 363.55999755859375,
-      "entry_timestamp": 1797454800,
+      "direction": "BUY",
+      "entry_index": 292,
+      "entry_price": 378.6000061035156,
+      "entry_timestamp": 1797521400,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797456600,
-      "stop_price": 369.0133975219726,
-      "target_price": 352.65319763183595
+      "signal_timestamp": 1797521400,
+      "stop_price": 372.9210060119629,
+      "target_price": 389.9580062866211
     },
     "XOM": {
       "direction": "BUY",
