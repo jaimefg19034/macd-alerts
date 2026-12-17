@@ -4,8 +4,8 @@
     "AMD": 1797454800,
     "AMZN": 1797454800,
     "AVGO": 1797454800,
-    "EURGBP=X": 1797487200,
-    "EURUSD=X": 1797487200,
+    "EURGBP=X": 1797512400,
+    "EURUSD=X": 1797512400,
     "GOOGL": 1797454800,
     "JPM": 1797454800,
     "META": 1797454800,
@@ -14,7 +14,7 @@
     "MU": 1797454800,
     "NVDA": 1797454800,
     "OCGN": 1797454800,
-    "SAN.MC": 1797438600,
+    "SAN.MC": 1797512400,
     "TSLA": 1797454800,
     "XOM": 1797454800
   },
@@ -23,8 +23,8 @@
     "AMD": 1797453000,
     "AMZN": 1797453000,
     "AVGO": 1797453000,
-    "EURGBP=X": 1797483600,
-    "EURUSD=X": 1797483600,
+    "EURGBP=X": 1797508800,
+    "EURUSD=X": 1797508800,
     "GOOGL": 1797453000,
     "JPM": 1797453000,
     "META": 1797453000,
@@ -33,7 +33,7 @@
     "MU": 1797453000,
     "NVDA": 1797453000,
     "OCGN": 1797453000,
-    "SAN.MC": 1797436800,
+    "SAN.MC": 1797508800,
     "TSLA": 1797453000,
     "XOM": 1797453000
   },
@@ -57,16 +57,6 @@
       "signal_timestamp": 1797370200,
       "stop_price": 254.6330450439453,
       "target_price": 243.34389526367187
-    },
-    "EURGBP=X": {
-      "direction": "SELL",
-      "entry_index": 1013,
-      "entry_price": 0.8387799859046936,
-      "entry_timestamp": 1797429600,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797429600,
-      "stop_price": 0.8408769358694553,
-      "target_price": 0.8345860859751701
     },
     "EURUSD=X": {
       "direction": "BUY",
@@ -129,14 +119,14 @@
       "target_price": 126.08745094299317
     },
     "SAN.MC": {
-      "direction": "SELL",
-      "entry_index": 372,
-      "entry_price": 10.15999984741211,
-      "entry_timestamp": 1797332400,
+      "direction": "BUY",
+      "entry_index": 388,
+      "entry_price": 10.11400032043457,
+      "entry_timestamp": 1797498000,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1797332400,
-      "stop_price": 10.31239984512329,
-      "target_price": 9.855199851989745
+      "signal_timestamp": 1797498000,
+      "stop_price": 9.962290315628051,
+      "target_price": 10.417420330047607
     },
     "TSLA": {
       "direction": "SELL",
