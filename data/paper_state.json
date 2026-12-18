@@ -4,8 +4,8 @@
     "AMD": 1797541200,
     "AMZN": 1797541200,
     "AVGO": 1797541200,
-    "EURGBP=X": 1797544800,
-    "EURUSD=X": 1797544800,
+    "EURGBP=X": 1797562800,
+    "EURUSD=X": 1797562800,
     "GOOGL": 1797541200,
     "JPM": 1797541200,
     "META": 1797541200,
@@ -23,8 +23,8 @@
     "AMD": 1797539400,
     "AMZN": 1797539400,
     "AVGO": 1797539400,
-    "EURGBP=X": 1797541200,
-    "EURUSD=X": 1797541200,
+    "EURGBP=X": 1797559200,
+    "EURUSD=X": 1797559200,
     "GOOGL": 1797539400,
     "JPM": 1797539400,
     "META": 1797539400,
@@ -67,6 +67,16 @@
       "signal_timestamp": 1797521400,
       "stop_price": 375.8760060119629,
       "target_price": 393.0480062866211
+    },
+    "EURGBP=X": {
+      "direction": "SELL",
+      "entry_index": 1045,
+      "entry_price": 0.8386099934577942,
+      "entry_timestamp": 1797562800,
+      "risk_mode": "fixed_sl_tp_v1",
+      "signal_timestamp": 1797562800,
+      "stop_price": 0.8407065184414386,
+      "target_price": 0.8344169434905052
     },
     "SAN.MC": {
       "direction": "BUY",
