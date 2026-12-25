@@ -4,7 +4,7 @@
     "AMD": 1798135200,
     "AMZN": 1798135200,
     "AVGO": 1798135200,
-    "EURGBP=X": 1798185600,
+    "EURGBP=X": 1798194368,
     "EURUSD=X": 1798184950,
     "GOOGL": 1798135200,
     "JPM": 1798135200,
@@ -23,7 +23,7 @@
     "AMD": 1798133400,
     "AMZN": 1798133400,
     "AVGO": 1798133400,
-    "EURGBP=X": 1798182000,
+    "EURGBP=X": 1798192800,
     "EURUSD=X": 1798182000,
     "GOOGL": 1798133400,
     "JPM": 1798133400,
@@ -69,14 +69,14 @@
       "target_price": 386.4286047363281
     },
     "EURGBP=X": {
-      "direction": "BUY",
-      "entry_index": 1042,
-      "entry_price": 0.8367599844932556,
-      "entry_timestamp": 1798146000,
+      "direction": "SELL",
+      "entry_index": 1039,
+      "entry_price": 0.8360599875450134,
+      "entry_timestamp": 1798194368,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1798146000,
-      "stop_price": 0.8346680845320226,
-      "target_price": 0.8409437844157218
+      "signal_timestamp": 1798196400,
+      "stop_price": 0.8381501375138759,
+      "target_price": 0.8318796876072884
     },
     "EURUSD=X": {
       "direction": "BUY",
