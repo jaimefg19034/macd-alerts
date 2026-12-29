@@ -1,30 +1,30 @@
 {
   "last_bar_processed": {
-    "AAPL": 1798491600,
-    "AMD": 1798491600,
-    "AMZN": 1798491600,
-    "AVGO": 1798491600,
-    "EURGBP=X": 1798524000,
-    "EURUSD=X": 1798524000,
-    "GOOGL": 1798491600,
-    "JPM": 1798491600,
-    "META": 1798491600,
-    "MRNA": 1798491600,
-    "MSFT": 1798491600,
-    "MU": 1798491600,
-    "NVDA": 1798491600,
-    "OCGN": 1798491600,
-    "SAN.MC": 1798475400,
-    "TSLA": 1798491600,
-    "XOM": 1798491600
+    "AAPL": 1798554600,
+    "AMD": 1798554600,
+    "AMZN": 1798554600,
+    "AVGO": 1798554600,
+    "EURGBP=X": 1798556400,
+    "EURUSD=X": 1798556400,
+    "GOOGL": 1798554600,
+    "JPM": 1798554600,
+    "META": 1798554600,
+    "MRNA": 1798554600,
+    "MSFT": 1798554600,
+    "MU": 1798554600,
+    "NVDA": 1798554600,
+    "OCGN": 1798554600,
+    "SAN.MC": 1798556400,
+    "TSLA": 1798554600,
+    "XOM": 1798554600
   },
   "last_processed": {
     "AAPL": 1798489800,
     "AMD": 1798489800,
     "AMZN": 1798489800,
     "AVGO": 1798489800,
-    "EURGBP=X": 1798520400,
-    "EURUSD=X": 1798520400,
+    "EURGBP=X": 1798552800,
+    "EURUSD=X": 1798552800,
     "GOOGL": 1798489800,
     "JPM": 1798489800,
     "META": 1798489800,
@@ -33,7 +33,7 @@
     "MU": 1798489800,
     "NVDA": 1798489800,
     "OCGN": 1798489800,
-    "SAN.MC": 1798473600,
+    "SAN.MC": 1798552800,
     "TSLA": 1798489800,
     "XOM": 1798489800
   },
@@ -79,14 +79,14 @@
       "target_price": 386.4286047363281
     },
     "EURGBP=X": {
-      "direction": "SELL",
-      "entry_index": 979,
-      "entry_price": 0.8364700078964233,
-      "entry_timestamp": 1798455600,
+      "direction": "BUY",
+      "entry_index": 983,
+      "entry_price": 0.8350399732589722,
+      "entry_timestamp": 1798556400,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1798455600,
-      "stop_price": 0.8385611829161643,
-      "target_price": 0.8322876578569413
+      "signal_timestamp": 1798556400,
+      "stop_price": 0.8329523733258248,
+      "target_price": 0.8392151731252669
     },
     "EURUSD=X": {
       "direction": "BUY",
@@ -107,16 +107,6 @@
       "signal_timestamp": 1798479000,
       "stop_price": 315.92890991210936,
       "target_price": 301.9222094726562
-    },
-    "MRNA": {
-      "direction": "SELL",
-      "entry_index": 268,
-      "entry_price": 233.3800048828125,
-      "entry_timestamp": 1798471800,
-      "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1798471800,
-      "stop_price": 236.88070495605467,
-      "target_price": 226.37860473632813
     },
     "MSFT": {
       "direction": "SELL",
