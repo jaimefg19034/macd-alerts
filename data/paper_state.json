@@ -4,8 +4,8 @@
     "AMD": 1798578000,
     "AMZN": 1798578000,
     "AVGO": 1798578000,
-    "EURGBP=X": 1798596000,
-    "EURUSD=X": 1798596000,
+    "EURGBP=X": 1798624800,
+    "EURUSD=X": 1798624800,
     "GOOGL": 1798578000,
     "JPM": 1798578000,
     "META": 1798578000,
@@ -14,7 +14,7 @@
     "MU": 1798578000,
     "NVDA": 1798578000,
     "OCGN": 1798578000,
-    "SAN.MC": 1798561800,
+    "SAN.MC": 1798624800,
     "TSLA": 1798578000,
     "XOM": 1798578000
   },
@@ -23,8 +23,8 @@
     "AMD": 1798576200,
     "AMZN": 1798576200,
     "AVGO": 1798576200,
-    "EURGBP=X": 1798592400,
-    "EURUSD=X": 1798592400,
+    "EURGBP=X": 1798621200,
+    "EURUSD=X": 1798621200,
     "GOOGL": 1798576200,
     "JPM": 1798576200,
     "META": 1798576200,
@@ -33,7 +33,7 @@
     "MU": 1798576200,
     "NVDA": 1798576200,
     "OCGN": 1798576200,
-    "SAN.MC": 1798560000,
+    "SAN.MC": 1798621200,
     "TSLA": 1798576200,
     "XOM": 1798576200
   },
@@ -90,13 +90,13 @@
     },
     "EURUSD=X": {
       "direction": "SELL",
-      "entry_index": 978,
-      "entry_price": 1.0639430284500122,
-      "entry_timestamp": 1798563600,
+      "entry_index": 994,
+      "entry_price": 1.0613458156585693,
+      "entry_timestamp": 1798621200,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1798563600,
-      "stop_price": 1.0666028860211372,
-      "target_price": 1.058623313307762
+      "signal_timestamp": 1798621200,
+      "stop_price": 1.0639991801977158,
+      "target_price": 1.0560390865802765
     },
     "JPM": {
       "direction": "SELL",
@@ -149,14 +149,14 @@
       "target_price": 0.8464220184087753
     },
     "SAN.MC": {
-      "direction": "SELL",
-      "entry_index": 386,
-      "entry_price": 10.661999702453613,
-      "entry_timestamp": 1798041600,
+      "direction": "BUY",
+      "entry_index": 368,
+      "entry_price": 10.817999839782715,
+      "entry_timestamp": 1798624800,
       "risk_mode": "fixed_sl_tp_v1",
-      "signal_timestamp": 1798041600,
-      "stop_price": 10.821929697990416,
-      "target_price": 10.342139711380005
+      "signal_timestamp": 1798624800,
+      "stop_price": 10.655729842185973,
+      "target_price": 11.142539834976196
     },
     "XOM": {
       "direction": "SELL",
